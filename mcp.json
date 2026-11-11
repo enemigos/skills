@@ -1,12 +1,4 @@
 {
-  "opensrc": {
-    "command": "npx",
-    "args": ["-y", "opensrc-mcp"]
-  },
-  "grep-app": {
-    "type": "http",
-    "url": "https://mcp.grep.app"
-  },
   "exa": {
     "type": "http",
     "url": "https://mcp.exa.ai/mcp?tools=web_search_exa,crawling_exa,web_search_advanced_exa",
